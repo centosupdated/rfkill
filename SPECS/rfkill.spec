@@ -1,11 +1,11 @@
 Name:           rfkill
 Version:        0.4
-Release:        9%{?dist}
+Release:        10%{?dist}
 Summary:        A tool for enabling and disabling wireless devices
 
 Group:          System Environment/Base
 License:        ISC
-URL:            http://www.linuxwireless.org/en/users/Documentation/rfkill
+URL:            http://wireless.kernel.org/en/users/Documentation/rfkill
 Source0:        http://wireless.kernel.org/download/rfkill/rfkill-%{version}.tar.bz2
 BuildRoot:      %{_tmppath}/%{name}-%{version}-%{release}-root-%(%{__id_u} -n)
 
@@ -39,6 +39,9 @@ rm -rf $RPM_BUILD_ROOT
 
 
 %changelog
+* Thu May 31 2018 John W. Linville <linville@redhat.com> - 0.4-10
+- Update URL in package header
+
 * Fri Jan 24 2014 Daniel Mach <dmach@redhat.com> - 0.4-9
 - Mass rebuild 2014-01-24
 
